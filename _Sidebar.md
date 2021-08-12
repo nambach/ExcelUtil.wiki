@@ -1,4 +1,4 @@
-# Menu
+# Wiki
 
 [Home](https://github.com/nambach/ExcelUtil/wiki)<br />
 
