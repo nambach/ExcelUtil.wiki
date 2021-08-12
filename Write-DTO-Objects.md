@@ -129,4 +129,4 @@ DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
 
 #### Result
 
-![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/expand-rows.jpg)
+![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/expand-rows.png)
