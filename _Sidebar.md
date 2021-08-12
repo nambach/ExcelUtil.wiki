@@ -4,7 +4,7 @@
 
 ## I. Write Excel
 ### 1. Write DTOs
-[A Simple Usage](https://github.com/nambach/ExcelUtil/wiki/1.a.-Write-DTO-Objects#a-simple-usage)<br />
+[A Simple Usage](https://github.com/nambach/ExcelUtil/wiki/1.a.-Write-DTO-Objects)<br />
 [Configure Styles](https://github.com/nambach/ExcelUtil/wiki/1.a.-Write-DTO-Objects#customize-styles)<br />
 [Merge Rows](https://github.com/nambach/ExcelUtil/wiki/1.a.-Write-DTO-Objects#merge-rows)<br />
 [Expand Rows](https://github.com/nambach/ExcelUtil/wiki/1.a.-Write-DTO-Objects#expand-rows)
