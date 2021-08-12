@@ -1,9 +1,6 @@
-# Pages
-
 [**Home**](https://github.com/nambach/ExcelUtil/wiki)<br />
-[**Notes**](https://github.com/nambach/ExcelUtil/wiki#Notes)
 
-# Write Excel
+# I. Write Excel
 
 ### 1. Write DTOs
 [A Simple Usage](https://github.com/nambach/ExcelUtil/wiki/Write-DTOs)<br />
