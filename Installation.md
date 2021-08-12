@@ -1,5 +1,3 @@
-# Installation
-
 ```xml
 <dependency>
     <groupId>io.github.nambach</groupId>
