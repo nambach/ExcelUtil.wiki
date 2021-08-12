@@ -1,6 +1,6 @@
-# Wiki
+# Table of Contents
 
-[**Home**](https://github.com/nambach/ExcelUtil/wiki)<br />
+[Home](https://github.com/nambach/ExcelUtil/wiki)<br />
 
 ## I. Write Excel
 ### 1. Write DTOs
