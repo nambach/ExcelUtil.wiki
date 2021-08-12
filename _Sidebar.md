@@ -1,16 +1,15 @@
 [**Home**](https://github.com/nambach/ExcelUtil/wiki)<br />
 
-# I. Write Excel
-
+## I. Write Excel
 ### 1. Write DTOs
 [A Simple Usage](https://github.com/nambach/ExcelUtil/wiki/Write-DTOs)<br />
 [Configure Styles](https://github.com/nambach/ExcelUtil/wiki/Write-DTOs)<br />
 [Merge Rows](https://github.com/nambach/ExcelUtil/wiki/Write-DTOs)<br />
-[Expand Rows](https://github.com/nambach/ExcelUtil/wiki/Write-DTOs)<br />
+[Expand Rows](https://github.com/nambach/ExcelUtil/wiki/Write-DTOs)
 
 ### 2. Custom Template
 [Example](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
-[Reused Template](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
+[Reused Template](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
 
 ### 3. Editor: Freestyle Writing
 [Navigate Through Sheets](https://github.com/nambach/ExcelUtil/wiki/Editor)<br />
