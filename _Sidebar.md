@@ -12,7 +12,7 @@
 
 ### 2. Custom Template
 [Example](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
-[Reused Template](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
+[Reused Template](https://github.com/nambach/ExcelUtil/wiki/Custom-Template#reused-template)
 
 ### 3. Editor: Freestyle Writing
 [Navigate Through Sheets](https://github.com/nambach/ExcelUtil/wiki/Editor)<br />
