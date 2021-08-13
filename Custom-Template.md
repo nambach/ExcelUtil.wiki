@@ -41,7 +41,7 @@
 
 # Reused Template
 
-Besides `DataTemplate<T>`, you can use `Template` to create a reusable set of cells. It provides the same interfaces as `Editor`, except for those related to sheet configuration. Therefore, you can just simply replace editor by template as below
+Besides `DataTemplate<T>`, you can use `Template` to create a reusable set of cells. It provides the same interfaces as `Editor` except for those related to sheet configuration. You can simply replace editor by template as below:
 
 ```java
     Template template = new Template();
