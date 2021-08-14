@@ -25,11 +25,3 @@
 _Release Date: 2021/07/24_
 
 * Official release
-
-## 2.0
-(Beta release)
-
-* Restructure core flow, rename classes and simplify interfaces
-
-## 1.0
-(Alpha release)
