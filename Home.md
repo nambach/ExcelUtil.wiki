@@ -12,10 +12,8 @@ This documentation provides a fully in-depth guides and sample use-cases where t
 - [**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
 - [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
 
-### 3. Do both - Why not?
-- [**Read and write using `Editor`**](https://github.com/nambach/ExcelUtil/wiki/)
-
 ### 4. Best Practices
+- [**Read and write using `Editor`**](https://github.com/nambach/ExcelUtil/wiki/)
 - [**Classes cheatsheet**](https://github.com/nambach/ExcelUtil/wiki/)
 - [**Working with `Style`**](https://github.com/nambach/ExcelUtil/wiki/)
 
