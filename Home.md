@@ -5,7 +5,7 @@ This documentation provides a fully in-depth guides and sample use-cases where t
 # User Guides
 
 ### 1. Write Excel
-- [**Write DTO list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
+- [**Write DTO list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List)
 - [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
 
 ### 2. Read Excel
