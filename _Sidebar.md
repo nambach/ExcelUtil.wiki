@@ -1,20 +1,17 @@
 # Wiki
 
-[Home](https://github.com/nambach/ExcelUtil/wiki)<br />
-[Installation](https://github.com/nambach/ExcelUtil/wiki/Installation)<br />
+[**Home**](https://github.com/nambach/ExcelUtil/wiki)<br />
+[**Installation**](https://github.com/nambach/ExcelUtil/wiki/Installation)<br />
 
-## I. Write Excel
-### 1. Write DTO Objects
-[A Simple Usage](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)<br />
-[Customize Styles](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects#customize-styles)<br />
-[Merge Rows](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects#merge-rows)<br />
-[Expand Rows](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects#expand-rows)
+## Write Excel
+[**Export data list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)<br />
+[**Create freestyle template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
 
-### 2. Custom Template
-[Example](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
-[Reused Template](https://github.com/nambach/ExcelUtil/wiki/Custom-Template#reused-template)
+## Read Excel
+[**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Read-DTO-Objects)<br />
+[**Validation**](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation)<br />
 
-### 3. Editor: Freestyle Writing
-[Navigate Through Sheets](https://github.com/nambach/ExcelUtil/wiki/Editor)<br />
-[Combine DTO's & Freestyle Template](https://github.com/nambach/ExcelUtil/wiki/Editor)<br />
-[Workbook Configurations](https://github.com/nambach/ExcelUtil/wiki/Editor)<br />
+## Best Practices
+[**Use `Editor` to read & write**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Use-Editor)<br />
+[**Cheatsheet**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Cheatsheet)<br />
+[**Working with `Style`**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Working-with-Style)<br />
