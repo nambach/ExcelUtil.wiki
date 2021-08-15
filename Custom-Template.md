@@ -3,10 +3,7 @@
 ```java
     int[] colIndexes = new int[]{0, 1, 2, 3};
 
-    Editor editor = new Editor();
-
-    // Newly created editor has no sheet, therefore need to create before writing
-    editor.goToSheet(0) // create-if-not-exist automatically
+    Editor editor = new Editor()
           .configSheet(cf -> cf.setColumnWidth(214, colIndexes)
                                .setRowHeightInPoints(30, 0)
                                .hideGrid(true));
