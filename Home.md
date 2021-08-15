@@ -9,13 +9,13 @@ This documentation provides a fully in-depth guides and sample use-cases where t
 - [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
 
 ### 2. Read Excel
-- [**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
-- [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
+- [**Read DTO list**](https://github.com/nambach/ExcelUtil/wiki/Read-DTO)
+- [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation)
 
 ### 4. Best Practices
-- [**Read and write using `Editor`**](https://github.com/nambach/ExcelUtil/wiki/)
-- [**Classes cheatsheet**](https://github.com/nambach/ExcelUtil/wiki/)
-- [**Working with `Style`**](https://github.com/nambach/ExcelUtil/wiki/)
+- [**Read and write using `Editor`**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Use-Editor)
+- [**Classes cheatsheet**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Cheatsheet)
+- [**Working with `Style`**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Working-with-Style)
 
 # Notes
 - Minimum version: JDK 8
