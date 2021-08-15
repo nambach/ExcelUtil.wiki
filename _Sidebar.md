@@ -4,11 +4,11 @@
 [**Installation**](https://github.com/nambach/ExcelUtil/wiki/Installation)<br />
 
 ## Write Excel
-[**Export data list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)<br />
-[**Create freestyle template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
+[**Write DTO list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List)<br />
+[**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
 
 ## Read Excel
-[**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Read-DTO-Objects)<br />
+[**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Read-DTO)<br />
 [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation)<br />
 
 ## Best Practices
