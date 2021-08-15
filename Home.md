@@ -5,8 +5,8 @@ This documentation provides a fully in-depth guides and sample use-cases where t
 # User Guides
 
 ### 1. Write Excel
-- [**Export data list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
-- [**Create freestyle template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
+- [**Write DTO list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
+- [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
 
 ### 2. Read Excel
 - [**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-Objects)
