@@ -1,25 +1,19 @@
+ExcelUtil is using Apache POI 5.0.0 internally.
+
 ```xml
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.1</version>
+    <version>2.3.0</version>
 </dependency>
-
-<!-- Apache POI dependencies -->
-<dependency>
-    <groupId>org.apache.poi</groupId>
-    <artifactId>poi</artifactId>
-    <version>4.1.2</version>
-</dependency>
-<dependency>
-    <groupId>org.apache.poi</groupId>
-    <artifactId>poi-ooxml</artifactId>
-    <version>4.1.2</version>
-</dependency>
-
 ```
 
 # Release Notes
+
+## 2.3.0
+_Release Date: 2021/08/25_
+
+* See [changelogs](https://github.com/nambach/ExcelUtil/releases/tag/v2.3.0)
 
 ## 2.1
 _Release Date: 2021/07/24_
