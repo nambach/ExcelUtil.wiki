@@ -122,9 +122,9 @@ DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
     .fromClass(Category.class)
     .includeFields("name")
     .column(c -> c.field("books")
-                  .asList(Book.class, bookCols -> bookCols
+                  .expandRows(Book.class, bookCols -> bookCols
                         .includeFields("isbn", "title")
-                        .column(bc -> bc.field("words").asList())));
+                        .column(bc -> bc.field("words").expandRows())));
 ```
 
 #### Result
