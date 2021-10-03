@@ -72,7 +72,6 @@ ReaderConfig<Book> readerConfig = ReaderConfig
     ...
     .handler(set -> set.atColumn(3)
                        .handle((book, cell) -> {
-                           // check if something wrong
                            Double rating = cell.readDouble();
                            if (rating == null) {
                                // set the error, and the row index with column title will be auto added
