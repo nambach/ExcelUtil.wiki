@@ -33,6 +33,7 @@ For example, with the below input, we will get these messages
 ![Result](https://raw.githubusercontent.com/nambach/ExcelUtil/master/wiki/img/reader-validation-1.png)
 
 ```
+Row 3: 'title': Title must not be null
 Row 4: 'isbn': Length must between 10 and 13; 'rating': must not be null
 Row 5: 'isbn': Length must between 10 and 13; 'author': Must provide author; 'rating': Rating must be between 0 and 5
 ```
