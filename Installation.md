@@ -8,7 +8,9 @@ ExcelUtil is using Apache POI 5.0.0 internally.
 </dependency>
 ```
 
-To use `SNAPSHOT` versions, add this into `pom.xml`
+# SNAPSHOT Releases
+
+Versions with `-SNAPSHOT` are pre-releases and unstable. If you want to try `-SNAPSHOT` versions, add this into `pom.xml`
 
 ```xml
 <repositories>
