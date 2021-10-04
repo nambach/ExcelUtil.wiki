@@ -81,11 +81,10 @@ ReaderConfig<Book> readerConfig = ReaderConfig
                            }
                        }))
     .beforeAddingItem((book, row) -> {
-        // manual validation...
-
-        // you can get current row's errors after reading the current item
+        // you can get errors for the current read item
         List<RowError> errors = row.getErrors();
 
+        // perform extra manual validation here...
         // skip item if it is not valid to add
         row.skipThisObject();
 
