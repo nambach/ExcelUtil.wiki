@@ -8,7 +8,7 @@ ReaderConfig<Book> readerConfig = ReaderConfig
     .column(0, "isbn", v -> v.isString().minLength(10, "ISBN must be at least 20 chars"))
     .column(1, "title", v -> v.notNull("Title must not be null"))
     .column(2, "author", v -> v.isString().notBlank("Must provide author"))
-    .column(3, "rating", v -> v.isDecimal().notNull());
+    .column(3, "rating", v -> v.isDecimal().notNull().between(0, 5, "Rating must be between 0 and 5"));
 
 // Read data
 Result<Book> books = readerConfig.readSheet(stream);
