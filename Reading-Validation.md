@@ -1,4 +1,4 @@
-**ExcelUtil** provides built-in validation APIs that are quite similar to [Jakarta Bean Validation](https://beanvalidation.org/).
+**ExcelUtil** provides built-in validation APIs that were inspired from [Jakarta Bean Validation](https://beanvalidation.org/).
 
 ```java
 ReaderConfig<Book> readerConfig = ReaderConfig
