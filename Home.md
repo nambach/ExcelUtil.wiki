@@ -1,6 +1,6 @@
-Welcome to **ExcelUtil** - the Apache POI wrapper utility for reading and writing Excel in declarative fashion.
+Welcome to **ExcelUtil** - the Apache POI wrapper utility for reading and writing Excel in a declarative fashion.
 
-This documentation provides a fully in-depth guides and sample use-cases where this library can make your life easier when it comes to handling Excel.
+This documentation provides fully in-depth guides and sample use-cases where this library can make your life easier when it comes to handling Excel.
 
 # User Guides
 
@@ -19,7 +19,7 @@ This documentation provides a fully in-depth guides and sample use-cases where t
 
 # Notes
 - Minimum version: JDK 8
-- Support Excel version: 2007+ (.xlsx)
+- Support Excel version: 97-2003 (.xls), 2007+ (.xlsx)
 
 # Questions and supports
 
