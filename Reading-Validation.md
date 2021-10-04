@@ -64,7 +64,7 @@ ReaderConfig<Book> readerConfig = ReaderConfig
 
 ## Manual validation
 
-For more flexible validations, you can specify it inside `.handler()` and `.beforeAddingItem()` as below
+For more flexible validations, you can specify inside `.handler()` and `.beforeAddingItem()` as below
 
 ```java
 ReaderConfig<Book> readerConfig = ReaderConfig
