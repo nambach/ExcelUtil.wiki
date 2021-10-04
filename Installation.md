@@ -4,7 +4,7 @@ ExcelUtil is using Apache POI 5.0.0 internally.
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.3.0</version>
+    <version>2.3.2</version>
 </dependency>
 ```
 
