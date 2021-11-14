@@ -8,7 +8,7 @@
 [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
 
 ## Read Excel
-[**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Read-DTO)<br />
+[**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)<br />
 [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation)<br />
 
 ## Best Practices
