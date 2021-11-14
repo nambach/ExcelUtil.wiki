@@ -10,7 +10,7 @@ The fundamental idea of this library is the `Editor` class. It acts as a wrapper
 
 # Open a new `Editor`
 
-To create a new empty Excel file, simply create a new empty `Editor`. By default, `Editor` will use `XSSFWorkbook`.
+To create a new empty Excel file, simply create a new empty `Editor`. By default, `Editor` uses `XSSFWorkbook`.
 
 ```java
 // use try-with-resource to automatically release memory
