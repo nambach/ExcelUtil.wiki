@@ -9,7 +9,7 @@ This documentation provides fully in-depth guides and sample use-cases where thi
 - [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
 
 ### 2. Read Excel
-- [**Read DTO list**](https://github.com/nambach/ExcelUtil/wiki/Read-DTO)
+- [**Read DTO list**](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)
 - [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation)
 
 ### 4. Best Practices
