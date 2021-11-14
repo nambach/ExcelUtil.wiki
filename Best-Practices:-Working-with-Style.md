@@ -4,7 +4,8 @@ One of the problem when writing data is that Excel file has some [limitations](h
 
 Therefore, in case we only use Apache POI, if our code is not carefully written, the chance is that we will have some error like this
 ```
-Exception: java.lang.IllegalStateException: The maximum number of Cell Styles was exceeded. You can define up to 64000 style in a .xlsx Workbook
+Exception: java.lang.IllegalStateException: The maximum number of Cell Styles was exceeded.
+You can define up to 64000 style in a .xlsx Workbook
 ```
 
 # Cache styles using **ExcelUtil**
