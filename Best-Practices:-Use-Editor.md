@@ -19,7 +19,7 @@ try (Editor editor = new Editor()) {
 }
 ```
 
-To open a current Excel file, you can either read it as `InputStream` or as `Workbook`.
+To open an existing file, you can either read it as `InputStream` or as `Workbook`.
 
 ```java
 InputStream stream = FileUtil.readFromDisk("...");
