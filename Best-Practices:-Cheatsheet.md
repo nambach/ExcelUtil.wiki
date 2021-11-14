@@ -1,6 +1,6 @@
 | Class | Functionality | Usage |
 | --- | --- | --- |
-| `Editor` | The core component of **ExcelUtil**, act as a wrapper of Apache POI `Workbook`. <br> It allows to both read and write data into Excel file. | See [Use `Editor`](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Use-Editor) | 
+| `Editor` | A wrapper of Apache POI `Workbook`. <br> It allows to both read and write data into Excel file. | See [Use `Editor`](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Use-Editor) | 
 | `DataTemplate<T>` | A template to export DTO list as Excel table | See [Write DTO list](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List) |
 | `Template` | A template to write pre-defined cells | See [Custom Template](https://github.com/nambach/ExcelUtil/wiki/Custom-Template) |
 | `Style` | An object to describe cell style | See [Write DTO list](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List) |
