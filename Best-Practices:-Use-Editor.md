@@ -106,7 +106,7 @@ editor.writeTemplate(template);
 
 # Read data
 
-To read a table section as a list of DTO, you need to provide a `ReaderConfig<T>` (as we introduced in [Read data as DTO list](https://github.com/nambach/ExcelUtil/wiki/Read-DTO)).
+To read a table section as a list of DTO, you need to provide a `ReaderConfig<T>` (as we introduced in [Read data as DTO list](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)).
 
 ```java
 ReaderConfig<Book> config = ...
