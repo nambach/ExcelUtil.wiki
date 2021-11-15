@@ -8,6 +8,7 @@ This documentation provides fully in-depth guides and sample use-cases where thi
 - [**Write DTO list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List)
 - [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)
 - [**Work with Excel 97-2003**](https://github.com/nambach/ExcelUtil/wiki/Work-with-Excel-97-&-2003)
+- [**Other things**](https://github.com/nambach/ExcelUtil/wiki/Writing-Excel:-Other-things)
 
 ### 2. Read Excel
 - [**Read DTO list**](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)
