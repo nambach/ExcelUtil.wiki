@@ -19,7 +19,7 @@ public class Main {
 
 # **Customize Styles**
 
-Since Apache POI has some [limitations](http://poi.apache.org/apidocs/dev/org/apache/poi/ss/SpreadsheetVersion.html#EXCEL97) regard to styling, **ExcelUtil** provides `Style` as an alternative wrapper to the original POI CellStyle. It allows you to configure much as possible as CellStyle, while handles caching automatically underneath.
+Since Excel has some [limitations](http://poi.apache.org/apidocs/dev/org/apache/poi/ss/SpreadsheetVersion.html#EXCEL97) regard to styling, **ExcelUtil** provides `Style` as an alternative wrapper to the original POI CellStyle. It allows you to style cells declaratively, while automatically handling caching underneath.
 
 To help the caching mechanism work efficiently, it is recommended to pre-define all styles before doing the writing process.
 
