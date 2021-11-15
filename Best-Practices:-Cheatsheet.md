@@ -6,3 +6,4 @@
 | `Style` | An object to describe cell style. | See [Working with Styles](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Working-with-Style), <br> [Write DTO list](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List) |
 | `ReaderConfig<T>` | A configuration object to read Excel table as list of DTOs. | See [Read data as list](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO) | 
 | `Validator<T>` | A set of rules to validate Java DTO. | See [Reading Validation](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation) |
+| `Constraint` | An object to define Excel constraint. <br> Currently only support drop-down values. | See [Others](https://github.com/nambach/ExcelUtil/wiki/Writing-Excel:-Other-things) |
