@@ -6,7 +6,7 @@
 ## Write Excel
 [**Write DTO list**](https://github.com/nambach/ExcelUtil/wiki/Write-DTO-List)<br />
 [**Create custom template**](https://github.com/nambach/ExcelUtil/wiki/Custom-Template)<br />
-[**Work with Excel 97-2003**](https://github.com/nambach/ExcelUtil/wiki/Excel-97%2D2003)<br />
+[**Work with Excel 97-2003**](https://github.com/nambach/ExcelUtil/wiki/Work-with-Excel-97-&-2003)<br />
 
 ## Read Excel
 [**Read data as list**](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)<br />
