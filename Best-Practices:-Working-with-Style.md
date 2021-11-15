@@ -57,7 +57,7 @@ There are some situations, a cell can have multiple styles overlapping each othe
 
 Here is an example of output file may look like.
 
-![Example](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/style-priority-example.png)
+<img src="https://github.com/nambach/ExcelUtil/blob/master/wiki/img/style-priority-example.png" width="850" />
 
 ## 2. Caching styles using tree
 
