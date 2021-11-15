@@ -1,16 +1,16 @@
-The fundamental idea of this library is the `Editor` class. It acts as a wrapper of the Apache POI `Workbook` to provide high-level functions that easily manipulate the Excel file. That means you can either read or write Excel using `Editor`.
+The fundamental idea of this library is the `Editor` class. It is a wrapper of the Apache POI `Workbook` to provide high-level functions that easily manipulate the Excel file.
 
 `Editor` provides 3 types of methods:
 
-1. **Navigation methods**: which allow you to iterate through sheets, or go to any specific cell with address.
+1. **Navigation methods**: which allow you to iterate through sheets or go to any specific cell.
 
-2. **Writing methods**: which allow you to apply styles and constraints, write data as table or as cells template.
+2. **Writing methods**: which allow you to apply styles and constraints, write data as a table or as a template of cells.
 
 3. **Reading methods**: which allow you to read a specific cell's value, or read a whole table as list.
 
 # Open a new `Editor`
 
-To create a new empty Excel file, simply create a new empty `Editor`. By default, `Editor` uses `XSSFWorkbook`.
+To create a blank Excel file, simply create an empty `Editor`. By default, `Editor` uses `XSSFWorkbook`.
 
 ```java
 // use try-with-resource to automatically release memory
@@ -38,11 +38,11 @@ try (Editor editor = new Editor(xls)) {
 
 # Navigation in `Editor`
 
-You can navigate to a sheet via its name or its index. If that sheet does not exist, `Editor` will create one for you.
+You can navigate to a sheet via its name or its index. If the sheet does not exist, `Editor` will create one for you.
 
 ```java
-editor.goToSheet(3); // If not found, editor will append new sheet
-editor.goToSheet("My Sheet"); // If not found, editor will create a new one with provided name
+editor.goToSheet(3); // If not found, editor will append new one
+editor.goToSheet("My Sheet"); // If not found, editor will create new one with provided name
 ```
 
 `Editor` implements `Iterable<Sheet>` (POI Sheet), so that you can iterate through existing sheets using the enhanced loop (you can use the traditional loop as well).
@@ -58,7 +58,7 @@ for (int i = 0; i < editor.getTotalSheets(); i++) {
 // enhanced loop
 for (Sheet sheet : editor) {
     // No need to call .goToSheet(),
-    // because 'sheet' is currently selected in editor 
+    // because 'sheet' is currently selected in 'editor'
     ...
 }
 ```
@@ -91,7 +91,7 @@ To write a list of DTO, you will need to specify a `DataTemplate<T>` (as we intr
 DataTemplate<Book> template = ...
 List<Book> books = ...
 
-editor.writeData(template, books);
+editor.goToCell("C4").writeData(template, books);
 
 ByteArrayInputStream stream = editor.exportToFile();
 ```
@@ -101,25 +101,31 @@ With cells template, `Editor` has similar interfaces as `Template` as we mention
 ```java
 Template template = ...
 
-editor.writeTemplate(template);
+editor.goToCell("C4").writeTemplate(template);
 ```
 
 # Read data
 
 To read a table section as a list of DTO, you need to provide a `ReaderConfig<T>` (as we introduced in [Read data as DTO list](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)).
 
+(Note that when using `Editor`, we can only read a single section at a time. We cannot read multiple sections or multiple sheets as we discussed in [Read data as DTO list](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO))
+
 ```java
 ReaderConfig<Book> config = ...
 
 Result<Book> books = editor
-    .gotoCell("A2") // navigate to started cell
+    .goToCell("A2") // the starting position
     .readSection(config);
+
+for (Book book : books) { // Result<Book> is a collection
+    ...
+}
 ```
 
 The best part of `Editor` is that you can read any cell's value in the most flexible way.
 
 ```java
-String companyName = editor.gotoCell("A3").readString();
-LocalDateTime eta = editor.gotoCell("A12").readLocalDateTime();
-Integer batchs = editor.gotoCell("C8").readInt(); // if there is no value, null will be returned
+String companyName = editor.goToCell("A3").readString();
+LocalDateTime eta = editor.goToCell("A12").readLocalDateTime();
+Integer batchs = editor.goToCell("C8").readInt(); // if there is no value, null will be returned
 ```
