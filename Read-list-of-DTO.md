@@ -1,7 +1,7 @@
 
-The building block to read data is `ReaderConfig<T>`. It holds rules to map each column into according field of class `<T>`, which is the opposite of the writing process.
+The component to read data is `ReaderConfig<T>`. It holds rules to map each column into the corresponding field of class `<T>`.
 
-Rule can be configured either based on column index, or based on column title. If you want to base on title, index of title row must be provided via `.titleAtRow(int)`
+Rules can be configured either based on column index or based on column title. If you want to base on title, index of **title row** must be provided via `.titleAtRow(int)`
 
 ```java
 ReaderConfig<Book> readerConfig = ReaderConfig
@@ -15,7 +15,7 @@ ReaderConfig<Book> readerConfig = ReaderConfig
         [...]
 ```
 
-You can directly retrieve the config from your already defined `DataTemplate<T>`.
+You can retrieve the config from the existing `DataTemplate<T>` as below.
 
 ```java
 DataTemplate<T> bookTemplate = ...
@@ -23,7 +23,7 @@ DataTemplate<T> bookTemplate = ...
 ReaderConfig<Book> readerConfig = bookTemplate.getReaderConfig();
 ```
 
-The config provides 2 options: reading a single sheet as list, or reading multiple/all sheets as map of list.
+The config provides 2 options: reading a single sheet as **a list** or reading multiple sheets as **a map of lists**.
 
 ```java
 InputStream stream = FileUtil.readFromDisk(".../book.xlsx");
@@ -43,11 +43,7 @@ bookMap.forEach((sheetName, bookList) -> {
 });
 ```
 
-
-
-For more flexible process while reading data, use built-in callback handler as below.
-
-
+For a more flexible way to read data, use the built-in `.handler()` as below.
 
 ```java
 ReaderConfig<Book> READER_CONFIG = ReaderConfig
