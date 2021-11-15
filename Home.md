@@ -4,7 +4,17 @@ This documentation provides fully in-depth guides and sample use-cases where thi
 
 # Installation
 
-See [here](https://github.com/nambach/ExcelUtil/wiki/Installation) for installation guide and release notes.
+ExcelUtil is using Apache POI 5.0.0 internally.
+
+```xml
+<dependency>
+    <groupId>io.github.nambach</groupId>
+    <artifactId>ExcelUtil</artifactId>
+    <version>2.3.2</version>
+</dependency>
+```
+
+See [here](https://github.com/nambach/ExcelUtil/wiki/Installation) for `SNAPSHOT` versions usage and release notes.
 
 # User Guides
 
