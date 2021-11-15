@@ -120,13 +120,31 @@ DataTemplate<Book> BOOK_TEMPLATE = DataTemplate
 The reverse flow of merging rows can also be achieved - instead of merging cells, you can expand a field of collection on multiple rows, other fields will be merged automatically.
 
 ```java
+public class Category {
+    private long id;
+    private String name;
+    private List<Book> books;
+}
+
+public class Book {
+    private String isbn;
+    private String title;
+    private double rating;
+    private String author;
+    private String subCategory;
+    private Category category;
+    private List<String> chars;
+}
+```
+
+```java
 DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
     .fromClass(Category.class)
     .includeFields("name")
     .column(c -> c.field("books")
                   .expandRows(Book.class, bookCols -> bookCols
                         .includeFields("isbn", "title")
-                        .column(bc -> bc.field("words").expandRows())));
+                        .column(bc -> bc.field("chars").expandRows())));
 ```
 
 #### Result
