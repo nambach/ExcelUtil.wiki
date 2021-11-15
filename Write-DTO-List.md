@@ -1,6 +1,8 @@
+To write DTO objects, we use `DataTemplate<T>`. A DataTemplate is a template of type `<T>` holding rules to extract fields and write as corresponding columns.
+
 # **A Simple Usage**
 
-To write DTO objects, use class `DataTemplate<T>`. A DataTemplate is a template of DTO type `<T>` holding rules to extract object's fields and write as according columns. Column's title will be generated based on field name, therefore DTO class should follow `camelCase` convention properly.
+Column titles will be generated based on fields' names. Hence DTO classes should follow the `camelCase` convention properly.
 
 ```java
 public class Main {
@@ -19,9 +21,9 @@ public class Main {
 
 # **Customize Styles**
 
-Since Excel has some [limitations](http://poi.apache.org/apidocs/dev/org/apache/poi/ss/SpreadsheetVersion.html#EXCEL97) regard to styling, **ExcelUtil** provides `Style` as an alternative wrapper to the original POI CellStyle. It allows you to style cells declaratively, while automatically handling caching underneath.
+Since Excel has some [limitations](http://poi.apache.org/apidocs/dev/org/apache/poi/ss/SpreadsheetVersion.html#EXCEL97) regard to styling, **ExcelUtil** provides `Style` as an alternative wrapper to the original POI `CellStyle`. It allows you to style cells declaratively, while automatically handling caching underneath.
 
-To help the caching mechanism work efficiently, it is recommended to pre-define all styles before doing the writing process.
+To assure the caching mechanism work properly, it is recommended to define all styles statically before doing the writing process. (Try not to define them dynamically)
 
 ```java
 Style BASED_STYLE = Style
@@ -30,10 +32,10 @@ Style BASED_STYLE = Style
     .fontSize((short) 12)
     .build();
 
-// it is able to accumulate previous style. It will not affect
-// the caching mechanism as long as you pre-define them
+// it is able to accumulate existing styles. It will not affect
+// the caching mechanism as long as you define them statically.
 Style HEADER_STYLE = Style
-    .builder(BASED_STYLE)
+    .builder(BASED_STYLE) // accumulate from BASED_STYLE
     .fontColorInHex("#ffffff")
     .backgroundColorInHex("#191970")
     .border(BorderSide.FULL)
@@ -41,7 +43,7 @@ Style HEADER_STYLE = Style
     .build();
 ```
 
-Below is an example of conditional styling.
+Below is a full example of styling.
 
 ```java
 public class Main {
@@ -56,13 +58,13 @@ public class Main {
             .column(c -> c.title("Category")
                           .transform(book -> book.getCategory().getName()))  // derive new column
             .column(c -> c.field("rating")
-                          .conditionalStyle(book -> book.getRating() > 4 ?  // styles with conditions
+                          .conditionalStyle(book -> book.getRating() > 4 ?  // conditional cell style
                                                     HIGH_RATE : null))
             .config(cf -> cf.startAtCell("A2")
                             .autoSizeColumns(true)
                             .headerStyle(HEADER_STYLE)
-                            .dataStyle(DATA_STYLE)
-                            .conditionalRowStyle(book -> book.getTitle() // selective styling
+                            .dataStyle(DATA_STYLE) // background style
+                            .conditionalRowStyle(book -> book.getTitle() // selective row style
                                             .contains("Harry Potter") ? FAVORITE_ONE : null));
 
     public static void main(String[] args) {
@@ -79,7 +81,7 @@ public class Main {
 
 # **Merge Rows**
 
-You can merge your data rows, either based on same cell values or a particular value that you specify.
+You can merge cells in a row based on similar values.
 
 Before doing so, you might want to sort your data so that the merging process can perform correctly.
 
@@ -100,7 +102,7 @@ DataTemplate<Book> BOOK_TEMPLATE = DataTemplate
     .includeFields("title")
     .column(c -> c.field("subCategory")
                     .style(VCENTER)
-                    .mergeOnValue(true))  // merge cells with the same value consecutively
+                    .mergeOnValue(true))  // merge cells having similar value consecutively
     .column(c -> c.title("Category")
                     .style(VCENTER)
                     .transform(book -> book.getCategory().getName())
@@ -115,7 +117,7 @@ DataTemplate<Book> BOOK_TEMPLATE = DataTemplate
 
 # Expand Rows
 
-The reverse flow of merging rows can also be done - instead of merging rows on same value, if object has a field as collection, you can expand that collection on multiple rows, other fields will remain in only one row.
+The reverse flow of merging rows can also be achieved - instead of merging cells, you can expand a field of collection on multiple rows, other fields will be merged automatically.
 
 ```java
 DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
