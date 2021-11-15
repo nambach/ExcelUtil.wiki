@@ -1,4 +1,4 @@
-Welcome to **ExcelUtil** - the Apache POI wrapper utility for reading and writing Excel in a declarative fashion.
+**ExcelUtil** is a wrapper library of Apache POI for reading and writing Excel in declarative fashion.
 
 This documentation provides fully in-depth guides and sample use-cases where this library can make your life easier when it comes to handling Excel.
 
