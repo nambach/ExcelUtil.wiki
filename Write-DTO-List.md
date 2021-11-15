@@ -23,7 +23,7 @@ public class Main {
 
 Since Excel has some [limitations](http://poi.apache.org/apidocs/dev/org/apache/poi/ss/SpreadsheetVersion.html#EXCEL97) regard to styling, **ExcelUtil** provides `Style` as an alternative wrapper to the original POI `CellStyle`. It allows you to style cells declaratively, while automatically handling caching underneath.
 
-To assure the caching mechanism work properly, it is recommended to define all styles statically before doing the writing process. (Try not to define them dynamically)
+To assure the caching mechanism work properly, it is recommended to define all styles statically before doing the writing process.
 
 ```java
 Style BASED_STYLE = Style
