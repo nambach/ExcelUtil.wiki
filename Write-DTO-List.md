@@ -75,7 +75,7 @@ public class Main {
 }
 ```
 
-#### Result
+Here is the result.
 
 ![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/custom-styles.png)
 
@@ -111,7 +111,7 @@ DataTemplate<Book> BOOK_TEMPLATE = DataTemplate
                     .autoSizeColumns(true));
 ```
 
-#### Result
+Here is the result.
 
 ![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/merge-rows.png)
 
@@ -147,6 +147,6 @@ DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
                         .column(bc -> bc.field("words").expandRows())));
 ```
 
-#### Result
+Here is the result.
 
 ![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/expand-rows.png)
