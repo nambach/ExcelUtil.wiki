@@ -2,6 +2,10 @@
 
 This documentation provides fully in-depth guides and sample use-cases where this library can make your life easier when it comes to handling Excel.
 
+# Installation
+
+See [here](https://github.com/nambach/ExcelUtil/wiki/Installation) for installation guide and release notes.
+
 # User Guides
 
 ### 1. Write Excel
@@ -14,7 +18,7 @@ This documentation provides fully in-depth guides and sample use-cases where thi
 - [**Read DTO list**](https://github.com/nambach/ExcelUtil/wiki/Read-list-of-DTO)
 - [**Validation**](https://github.com/nambach/ExcelUtil/wiki/Reading-Validation)
 
-### 4. Best Practices
+### 3. Best Practices
 - [**Read and write using `Editor`**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Use-Editor)
 - [**Classes cheatsheet**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Cheatsheet)
 - [**Working with `Style`**](https://github.com/nambach/ExcelUtil/wiki/Best-Practices:-Working-with-Style)
