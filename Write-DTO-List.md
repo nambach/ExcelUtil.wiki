@@ -133,7 +133,7 @@ public class Book {
     private String author;
     private String subCategory;
     private Category category;
-    private List<String> chars;
+    private List<String> words;
 }
 ```
 
@@ -144,7 +144,7 @@ DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
     .column(c -> c.field("books")
                   .expandRows(Book.class, bookCols -> bookCols
                         .includeFields("isbn", "title")
-                        .column(bc -> bc.field("chars").expandRows())));
+                        .column(bc -> bc.field("words").expandRows())));
 ```
 
 #### Result
