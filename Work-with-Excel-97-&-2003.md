@@ -42,6 +42,6 @@ editor.configWorkbook(f -> f.setXLSColorPolicy(HSSFColorCache.Policy.OVERRIDE));
 editor.configWorkbook(f -> f.setXLSColorPolicy(HSSFColorCache.Policy.USE_MOST_SIMILAR));
 ```
 
-Here is the comparison between the 2 strategies.
+Here is the comparison between the 2 strategies (see the [source code](https://github.com/nambach/ExcelUtil/blob/master/src/test/java/write/Sample3.java)).
 
 ![Comparison](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/excel97compare.png)
