@@ -5,6 +5,7 @@ ReaderConfig<Book> readerConfig = ReaderConfig
     .fromClass(Book.class)
     .titleAtRow(1)
     .dataFromRow(2)
+    // specify validation rules along with reading rules
     .column(0, "isbn", v -> v.isString().minLength(10, "ISBN must be at least 20 chars"))
     .column(1, "title", v -> v.notNull("Title must not be null"))
     .column(2, "author", v -> v.isString().notBlank("Must provide author"))
@@ -38,7 +39,7 @@ Row 4: 'isbn': Length must between 10 and 13; 'rating': must not be null
 Row 5: 'isbn': Length must between 10 and 13; 'author': Must provide author; 'rating': Rating must be between 0 and 5
 ```
 
-If you want to isolate validation logic into separated objects for further reuse, you can do as below.
+If you want to separate validation logic for further re-use, you can do as below.
 
 ```java
 // Declare independent validation object
@@ -55,10 +56,10 @@ Validator<Book> bookValidator = Validator
               .validate(v -> v.isDecimal().notNull()
                               .between(0, 5, "Rating must be between 0 and 5")));
 
-// Then add it to the reader
+
 ReaderConfig<Book> readerConfig = ReaderConfig
     .fromClass(Book.class)
-    .validator(bookValidator)
+    .validator(bookValidator) // Then add it to the reader config
     ...
 ```
 
