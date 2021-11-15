@@ -12,6 +12,7 @@
     editor.useStyle(HEADER)
           .writeCell(c -> c.text("Travel Services Invoice")
                            .colSpan(2)
+                           // It is not recommended to do as below - you should declare styles separately
                            .style(s -> s.fontSize((short) 16)))
           .applyStyle(HEADER, "C1:D1");
 
@@ -36,9 +37,9 @@
 
 ![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/custom-template.png)
 
-# Reused Template
+# Reused `Template`
 
-Besides `DataTemplate<T>`, you can use `Template` to create a reusable set of cells. It provides the same interfaces as `Editor` except for those related to sheet configuration. You can simply replace editor by template as below:
+Instead of using `Editor`, you can use `Template` to create a reusable template of cells. It provides the same interfaces as `Editor` except for those related to sheet configuration. Simply replace `editor` with `template` as below:
 
 ```java
     Template template = new Template();
