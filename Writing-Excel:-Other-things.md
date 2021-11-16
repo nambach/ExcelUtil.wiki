@@ -37,13 +37,14 @@ Editor editor = new Editor(wb);
 
 To let `SXSSFWorkbook` works effectively, please remember **not to set auto-size columns** for the sheet, since the calculation process is expensive.
 
-Here is the comparison when writing 10,000 rows. 
+Here is the comparison when writing 10,000 rows.
+
 - The first benchmark (`LargeSample.testLargeXlsx`) uses `Editor` with the `SXSSFWorkbook` having "window size" of 100. The average runtime is 0.32s.
 - The second benchmark uses normal `Editor` with the default `XSSFWorkbook`. The average runtime is 1.26s.
 
 ![benchmark_writing](https://raw.githubusercontent.com/nambach/ExcelUtil/master/wiki/img/benchmark_writing.png)
 
-*(Benchmarks are performed using [**Java Microbenchmark Harness**](https://github.com/openjdk/jmh))*
+_(Benchmarks are performed using [**Java Microbenchmark Harness**](https://github.com/openjdk/jmh))_
 
 # Add comments
 
