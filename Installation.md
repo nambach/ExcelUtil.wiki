@@ -1,10 +1,10 @@
-ExcelUtil is using Apache POI 5.0.0 internally.
+ExcelUtil is using Apache POI `5.1.0` internally.
 
 ```xml
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.3.2</version>
+    <version>2.3.3</version>
 </dependency>
 ```
 
@@ -28,6 +28,11 @@ Versions with `-SNAPSHOT` are pre-releases and unstable. If you want to try `-SN
 ```
 
 # Release Notes
+
+## 2.3.3
+_Release Date: 2021/11/16_
+
+* See [changelogs](https://github.com/nambach/ExcelUtil/releases/tag/v2.3.3)
 
 ## 2.3.2
 _Release Date: 2021/10/04_
