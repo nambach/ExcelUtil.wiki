@@ -150,3 +150,7 @@ DataTemplate<Category> CATEGORY_TEMPLATE = DataTemplate
 Here is the result.
 
 ![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/expand-rows.png)
+
+## Important Notes
+
+With "Merge Rows" and "Expand Rows" sections, please note that the performance of the writing process will be badly impacted when the data set becomes sufficiently large.
