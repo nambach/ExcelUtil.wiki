@@ -10,7 +10,7 @@ ExcelUtil is using Apache POI 5.1.0 internally.
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.3.3</version>
+    <version>2.3.4</version>
 </dependency>
 ```
 
