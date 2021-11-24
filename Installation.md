@@ -4,7 +4,7 @@ ExcelUtil is using Apache POI `5.1.0` internally.
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.3.3</version>
+    <version>2.3.4</version>
 </dependency>
 ```
 
@@ -29,10 +29,17 @@ Versions with `-SNAPSHOT` are pre-releases and unstable. If you want to try `-SN
 
 # Release Notes
 
+## 2.3.4
+_Release Date: 2021/11/24_
+
+- [Performance] Fix merging rows on large data set
+- Add more data types for writing DTOs
+
 ## 2.3.3
 _Release Date: 2021/11/16_
 
-* See [changelogs](https://github.com/nambach/ExcelUtil/releases/tag/v2.3.3)
+- Update to POI `5.1.0`
+- Fix some navigation behaviors
 
 ## 2.3.2
 _Release Date: 2021/10/04_
