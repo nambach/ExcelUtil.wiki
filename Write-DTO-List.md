@@ -79,6 +79,18 @@ Here is the result.
 
 ![Result](https://github.com/nambach/ExcelUtil/blob/master/wiki/img/custom-styles.png)
 
+# Supported field types
+
+**ExcelUtil** automatically writes data types that are specified in the original POI `.setCellValue()` method as below.
+
+| Category | Java Types |
+|---|---|
+| Basic (both primitive & wrapper) | int, long, float, double, boolean |
+| Date | `Date`, `LocalDateTime`, `LocalDate`, `Calendar` |
+| Text | `String`, `RichTextString` (from POI) |
+
+If the type of the field is not matched any of the above, **ExcelUtil** will convert the field to `String` by invoking method `.toString()`.
+
 # **Merge Rows**
 
 You can merge cells in a row based on similar values.
@@ -92,7 +104,7 @@ books.sort(Comparator
      .thenComparing(Book::getTitle));
 ```
 
-Here is example of how to configure merge rows.
+Here is an example of how to configure merge rows.
 
 ```java
 Style VCENTER = Style.builder().verticalAlignment(VerticalAlignment.CENTER).build();
