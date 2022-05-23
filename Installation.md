@@ -1,10 +1,10 @@
-ExcelUtil is using Apache POI `5.1.0` internally.
+ExcelUtil is using Apache POI `5.2.2` internally.
 
 ```xml
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.3.4</version>
+    <version>2.5.0</version>
 </dependency>
 ```
 
@@ -28,6 +28,14 @@ Versions with `-SNAPSHOT` are pre-releases and unstable. If you want to try `-SN
 ```
 
 # Release Notes
+
+## 2.5.0
+_Release Date: 2022/05/23_
+
+- Update Apache POI `5.2.2`.
+- Replace `System.out` and `System.err` with loggers #26.
+- **[Breaking Change]!** Remove `.split()` method in `DataTemplate` and `ColumnTemplate`. Add new alternative method `.filter()` with more explicit meaning. 
+  - Please notice that `.split()` and `.filter()` are **not the same** functionality - one removes on condition (`split`), and one filters by condition (`filter`).
 
 ## 2.3.4
 _Release Date: 2021/11/24_
