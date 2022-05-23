@@ -33,7 +33,7 @@ Versions with `-SNAPSHOT` are pre-releases and unstable. If you want to try `-SN
 _Release Date: 2022/05/23_
 
 - Update Apache POI `5.2.2`.
-- Replace `System.out` and `System.err` with loggers #26.
+- Replace `System.out` and `System.err` with loggers [#26](https://github.com/nambach/ExcelUtil/issues/26).
 - **[Breaking Change]!** Remove `.split()` method in `DataTemplate` and `ColumnTemplate`. Add new alternative method `.filter()` with more explicit meaning. 
   - Please notice that `.split()` and `.filter()` are **not the same** functionality - one removes on condition (`split`), and one filters by condition (`filter`).
 
