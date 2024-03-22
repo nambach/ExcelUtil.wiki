@@ -4,13 +4,13 @@ This documentation provides fully in-depth guides and sample use-cases where thi
 
 # Installation
 
-ExcelUtil is using Apache POI 5.2.2 internally.
+ExcelUtil is using Apache POI 5.2.5 internally.
 
 ```xml
 <dependency>
     <groupId>io.github.nambach</groupId>
     <artifactId>ExcelUtil</artifactId>
-    <version>2.5.0</version>
+    <version>2.5.1</version>
 </dependency>
 ```
 
