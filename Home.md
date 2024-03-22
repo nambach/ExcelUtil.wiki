@@ -14,8 +14,6 @@ ExcelUtil is using Apache POI 5.2.5 internally.
 </dependency>
 ```
 
-See [here](https://github.com/nambach/ExcelUtil/wiki/Installation) for `SNAPSHOT` versions usage and release notes.
-
 # User Guides
 
 ### 1. Write Excel
