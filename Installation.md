@@ -8,26 +8,13 @@ ExcelUtil is using Apache POI `5.2.2` internally.
 </dependency>
 ```
 
-# SNAPSHOT Releases
-
-Versions with `-SNAPSHOT` are pre-releases and unstable. If you want to try `-SNAPSHOT` versions, add this into `pom.xml`
-
-```xml
-<repositories>
-  <repository>
-    <id>snapshot</id>
-    <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
-    <releases>
-      <enabled>false</enabled>
-    </releases>
-    <snapshots>
-      <enabled>true</enabled>
-    </snapshots>
-  </repository>
-</repositories>
-```
-
 # Release Notes
+
+## 2.5.1
+_Release Date: 2024/03/22_
+
+- Update Apache POI `5.2.5`.
+- Added `readSheetOrThrow` and fixed `readSheet(InputStream stream, String sheetName)` to return `Result` instead of `List` via [#33](https://github.com/nambach/ExcelUtil/pull/33).
 
 ## 2.5.0
 _Release Date: 2022/05/23_
